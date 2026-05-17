@@ -1,4 +1,4 @@
-import { createImage, deleteImage, updateImage } from '@/app/admin/actions'
+import { createImage, deleteImage, updateImage, uploadImage } from '@/app/admin/actions'
 import { createSupabaseServerClient } from '@/lib/supabase-server'
 
 type ImageRow = {
@@ -35,6 +35,23 @@ export default async function AdminImagesPage() {
           <h2>Images</h2>
         </div>
       </header>
+
+      <section className="admin-panel">
+        <h3>Upload new image</h3>
+        <form action={uploadImage} className="admin-form">
+          <label>
+            Image file
+            <input accept="image/jpeg,image/jpg,image/png,image/webp,image/gif,image/heic" name="image" required type="file" />
+          </label>
+          <label className="admin-check">
+            <input name="is_common_use" type="checkbox" />
+            Common use
+          </label>
+          <button className="admin-button admin-button-primary" type="submit">
+            Upload image
+          </button>
+        </form>
+      </section>
 
       <section className="admin-panel">
         <h3>Create image</h3>

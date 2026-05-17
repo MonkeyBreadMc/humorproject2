@@ -8,6 +8,7 @@ export default function Home() {
         <Link href="/experiences">View Student Experiences</Link>
         <Link href="/captions">Rate Captions</Link>
         <Link href="/generate">Generate Captions</Link>
+        <Link href="/admin">Admin Area</Link>
       </nav>
     </main>
   )

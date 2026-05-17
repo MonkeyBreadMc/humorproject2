@@ -403,6 +403,23 @@ code {
   white-space: nowrap;
 }
 
+.admin-row-editor {
+  min-width: 260px;
+}
+
+.admin-row-editor summary {
+  cursor: pointer;
+  font-weight: 800;
+  margin-bottom: 0.75rem;
+}
+
+.admin-row-editor .admin-form {
+  background: #f7f6f1;
+  border-radius: 7px;
+  margin-bottom: 0.75rem;
+  padding: 0.8rem;
+}
+
 .admin-table th {
   color: #4f554e;
   font-size: 0.78rem;

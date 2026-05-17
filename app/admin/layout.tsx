@@ -1,4 +1,5 @@
 import { signInWithGoogle, signOut } from '@/app/actions'
+import { resourceConfigs } from '@/app/admin/resources'
 import { createSupabaseServerClient } from '@/lib/supabase-server'
 import Link from 'next/link'
 
@@ -88,6 +89,11 @@ export default async function AdminLayout({
           <Link href="/admin/profiles">Profiles</Link>
           <Link href="/admin/images">Images</Link>
           <Link href="/admin/captions">Captions</Link>
+          {resourceConfigs.map((resource) => (
+            <Link href={`/admin/${resource.slug}`} key={resource.slug}>
+              {resource.title}
+            </Link>
+          ))}
           <Link href="/">Public app</Link>
         </nav>
         <form action={signOut}>
